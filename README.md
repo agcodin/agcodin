@@ -11,10 +11,13 @@ internship.
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [FlightSim Native](https://github.com/agcodin/flightsim-native) | Desktop flight simulator with working flight decks, air traffic control and autoland | C++, Unreal Engine, JSBSim |
-| [Order book engine](https://github.com/agcodin/lob-rl-market-maker) | Matching engine with a 3.9 to 5.9 ns median per operation, and market makers trained against it | C++20, Python, PyTorch |
+| [Order book engine](https://github.com/agcodin/lob-rl-market-maker) | Matching engine with a 3.9 to 5.9 ns median per operation, and market makers trained against it. [Trade against it in your browser](https://agcodin.github.io/lob-rl-market-maker/) | C++20, Python, PyTorch |
 | [Starship Catch](https://github.com/agcodin/starship-catch) | Booster return and tower catch flown by convex powered-descent guidance | Python, three.js |
 | [kvstore-wal](https://github.com/agcodin/kvstore-wal) | Durable key-value store whose crash tests found a real data-loss bug | Rust |
 | [Notchwise](https://agcodin.github.io/notchwise/) | Mac app that turns the notch into an assistant and blacks out secrets before upload | Swift |
+| [Lucid](https://github.com/agcodin/lucid) | Grammar and style checker that never sends your writing anywhere. [Try it](https://agcodin.github.io/lucid/) | TypeScript, WebAssembly |
+| [Self-Learning F1 Driver](https://github.com/agcodin/f1-self-driving) | Small neural network that taught itself to lap real circuits. [Watch it drive](https://agcodin.github.io/f1-self-driving/) | JavaScript |
+| [Flight Telemetry](https://github.com/agcodin/flight-telemetry) | Rocket ground station on a simulated radio link you can damage. [Fly it](https://agcodin.github.io/flight-telemetry/) | C++20, WebAssembly |
 | [ChessLM](https://agcodin.github.io/chesslm/) | 1.5B language model taught to play chess on a MacBook | Python, MLX |
 
 I also found that [Rosetta 2 gets two AVX2 shift instructions wrong](https://github.com/agcodin/rosetta-avx2-variable-shift),
