@@ -12,7 +12,7 @@ internship.
 | --- | --- | --- |
 | [FlightSim Native](https://github.com/agcodin/flightsim-native) | Desktop flight simulator with working flight decks, air traffic control and autoland | C++, Unreal Engine, JSBSim |
 | [Order book engine](https://github.com/agcodin/lob-rl-market-maker) | Matching engine with a 3.9 to 5.9 ns median per operation, and market makers trained against it. [Trade against it in your browser](https://agcodin.github.io/lob-rl-market-maker/) | C++20, Python, PyTorch |
-| [Starship Catch](https://github.com/agcodin/starship-catch) | Booster return and tower catch flown by convex powered-descent guidance | Python, three.js |
+| [Starship Catch](https://github.com/agcodin/starship-catch) | Booster landing burn and tower catch flown by convex powered-descent guidance. [Watch a catch](https://agcodin.github.io/starship-catch/) | Python, three.js |
 | [kvstore-wal](https://github.com/agcodin/kvstore-wal) | Durable key-value store whose crash tests found a real data-loss bug | Rust |
 | [Notchwise](https://agcodin.github.io/notchwise/) | Mac app that turns the notch into an assistant and blacks out secrets before upload | Swift |
 | [Lucid](https://github.com/agcodin/lucid) | Writing checker whose spelling, grammar and style checks run entirely on your machine. [Try it](https://agcodin.github.io/lucid/) | TypeScript, WebAssembly |
