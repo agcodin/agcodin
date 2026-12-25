@@ -15,7 +15,7 @@ internship.
 | [Starship Catch](https://github.com/agcodin/starship-catch) | Booster return and tower catch flown by convex powered-descent guidance | Python, three.js |
 | [kvstore-wal](https://github.com/agcodin/kvstore-wal) | Durable key-value store whose crash tests found a real data-loss bug | Rust |
 | [Notchwise](https://agcodin.github.io/notchwise/) | Mac app that turns the notch into an assistant and blacks out secrets before upload | Swift |
-| [Lucid](https://github.com/agcodin/lucid) | Grammar and style checker that never sends your writing anywhere. [Try it](https://agcodin.github.io/lucid/) | TypeScript, WebAssembly |
+| [Lucid](https://github.com/agcodin/lucid) | Writing checker whose spelling, grammar and style checks run entirely on your machine. [Try it](https://agcodin.github.io/lucid/) | TypeScript, WebAssembly |
 | [Self-Learning F1 Driver](https://github.com/agcodin/f1-self-driving) | Small neural network that taught itself to lap real circuits. [Watch it drive](https://agcodin.github.io/f1-self-driving/) | JavaScript |
 | [Flight Telemetry](https://github.com/agcodin/flight-telemetry) | Rocket ground station on a simulated radio link you can damage. [Fly it](https://agcodin.github.io/flight-telemetry/) | C++20, WebAssembly |
 | [ChessLM](https://agcodin.github.io/chesslm/) | 1.5B language model taught to play chess on a MacBook | Python, MLX |
