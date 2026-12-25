@@ -11,9 +11,10 @@ internship.
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [FlightSim Native](https://github.com/agcodin/flightsim-native) | Desktop flight simulator with working flight decks, air traffic control and autoland | C++, Unreal Engine, JSBSim |
+| [FlightSim](https://github.com/agcodin/flightsim) | Flight simulator in a browser tab with four aircraft and an autopilot that lands. [Fly it](https://agcodin.github.io/flightsim/) | TypeScript, WebAssembly, CesiumJS |
 | [Order book engine](https://github.com/agcodin/lob-rl-market-maker) | Matching engine with a 3.9 to 5.9 ns median per operation, and market makers trained against it. [Trade against it in your browser](https://agcodin.github.io/lob-rl-market-maker/) | C++20, Python, PyTorch |
 | [Starship Catch](https://github.com/agcodin/starship-catch) | Booster landing burn and tower catch flown by convex powered-descent guidance. [Watch a catch](https://agcodin.github.io/starship-catch/) | Python, three.js |
-| [kvstore-wal](https://github.com/agcodin/kvstore-wal) | Durable key-value store whose crash tests found a real data-loss bug | Rust |
+| [kvstore-wal](https://github.com/agcodin/kvstore-wal) | Durable key-value store whose simulated power cuts and failed fsyncs exposed five durability bugs, now fixed | Rust |
 | [Notchwise](https://agcodin.github.io/notchwise/) | Mac app that turns the notch into an assistant and blacks out secrets before upload | Swift |
 | [Lucid](https://github.com/agcodin/lucid) | Writing checker whose spelling, grammar and style checks run entirely on your machine. [Try it](https://agcodin.github.io/lucid/) | TypeScript, WebAssembly |
 | [Self-Learning F1 Driver](https://github.com/agcodin/f1-self-driving) | Small neural network that taught itself to lap real circuits. [Watch it drive](https://agcodin.github.io/f1-self-driving/) | JavaScript |
